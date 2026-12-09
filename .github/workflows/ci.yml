@@ -29,6 +29,6 @@ jobs:
 
       # Runs a set of commands using the runners shell
       - name: Dizer olá
-        run: ecoh Hello, World commit ${{github.sha}}
+        run: echo Hello, World commit ${{github.sha}}
      
         
